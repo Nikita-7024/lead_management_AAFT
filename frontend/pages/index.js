@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function Home(){ return <div style={{padding:20}}><h1>Lead Management Demo</h1><ul><li><Link href="/leads">Lead List</Link></li><li><Link href="/leads/new">Create Lead</Link></li></ul></div> }
